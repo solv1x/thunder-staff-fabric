@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "coolmod",
+  "version": "${version}",
+  "name": "CoolMod",
+  "description": "A flashy Fabric mod that adds a Thunder Staff: call lightning, blast enemies with a shockwave, and dash through the air.",
+  "authors": [
+    "solv1x"
+  ],
+  "contact": {
+    "homepage": "https://example.com/",
+    "sources": "https://example.com/"
+  },
+  "license": "MIT",
+  "icon": "assets/coolmod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.solv1x.coolmod.CoolMod"
+    ],
+    "client": [
+      "com.solv1x.coolmod.CoolModClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
